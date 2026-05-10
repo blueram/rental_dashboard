@@ -1,0 +1,7 @@
+streamlit
+pandas
+pillow
+openpyxl
+requests
+beautifulsoup4
+lxml
